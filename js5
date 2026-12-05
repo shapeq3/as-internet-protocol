@@ -41,3 +41,5 @@ for i in range(len(images)):
 
 plt.tight_layout()
 plt.show()
+
+cmdbash# pip install numpy matplotlib scikit-image scipy
